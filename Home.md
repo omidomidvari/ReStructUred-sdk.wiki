@@ -25,7 +25,7 @@ run the build (recommended)
 ```
 npm run build
 ```
-(not recommended) run the node script (in src dir)
+(not recommended) run the node script (in src dir with copied pacakge.json)
 ```
 npm run start-nodets
 ```
